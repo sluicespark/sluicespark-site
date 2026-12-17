@@ -8,7 +8,8 @@ Plain HTML and one stylesheet; no build step, no cookies, no third-party scripts
 | Home | `index.html` |
 | Maple Hollow privacy policy | `privacy/maple-hollow.html` |
 | Ana privacy policy | `privacy/ana.html` |
-| Terms of service (both apps) | `terms.html` |
+| Napkin CAD privacy policy | `privacy/napkin.html` |
+| Terms of service (all apps) | `terms.html` |
 
 When an app starts collecting new data, update its policy and the "Last updated" date before that version ships.
 The domain is registered at Porkbun. Its DNS has GitHub Pages' four A and four AAAA records on the root and `www` as a CNAME to `heyitsnak.github.io`; the MX and SPF records are Porkbun's email forwarding. `CNAME` holds the custom domain.
